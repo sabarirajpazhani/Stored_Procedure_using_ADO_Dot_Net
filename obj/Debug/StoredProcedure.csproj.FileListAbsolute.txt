@@ -1,0 +1,8 @@
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\bin\Debug\StoredProcedure.exe.config
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\bin\Debug\StoredProcedure.exe
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\bin\Debug\StoredProcedure.pdb
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\obj\Debug\StoredProcedure.csproj.AssemblyReference.cache
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\obj\Debug\StoredProcedure.csproj.CoreCompileInputs.cache
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\obj\Debug\StoredProcedure.exe
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\obj\Debug\StoredProcedure.pdb
+D:\ADO_DOT_NET\12-08-2025\StoredProcedure\StoredProcedure\obj\Debug\StoredProcedure.exe.config
